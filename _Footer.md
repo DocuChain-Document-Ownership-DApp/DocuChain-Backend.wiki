@@ -1,1 +1,0 @@
-_Revolutionizing Document and Property Management with Blockchain & NFTs_
